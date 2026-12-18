@@ -7,6 +7,18 @@
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;700&family=Work+Sans:wght@400;500;600;700&display=swap');
 
+  /* Smooth scrolling & Hide scrollbar */
+  html {
+    scroll-behavior: smooth;
+    -ms-overflow-style: none;  /* IE and Edge */
+    scrollbar-width: none;     /* Firefox */
+  }
+
+  html::-webkit-scrollbar,
+  body::-webkit-scrollbar {
+    display: none;             /* Chrome, Safari, Opera */
+  }
+
   * {
     margin: 0;
     padding: 0;
@@ -21,6 +33,7 @@
     display: flex;
     justify-content: center;
     align-items: center;
+    overflow-x: hidden;
   }
 
   /* FIXED BACKGROUND IMAGE & OVERLAY LAYERING */
